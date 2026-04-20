@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+artifacts/*
+!artifacts/.gitkeep
+!artifacts/fraud_model.joblib
+!artifacts/metrics.json
+data/*
+!data/.gitkeep
